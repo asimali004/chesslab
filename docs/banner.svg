@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">ChessLab — Exact Chess Evaluation</title><desc id="desc">A dark navy laboratory-style banner with chess squares and a flow diagram of FEN, UCI, and exact scoring.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a43"/><stop offset="1" stop-color="#08211f"/></linearGradient><pattern id="board" width="54" height="54" patternUnits="userSpaceOnUse"><path fill="#72e0b8" fill-opacity=".22" d="M0 0h27v27H0zm27 27h27v27H27z"/></pattern></defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/><rect x="890" y="12" width="294" height="294" rx="16" fill="url(#board)"/>
+<path d="M1014 215h112v16h-112zm9-12c6-20 11-32 7-47l-31 14-18-19 46-66-6-24 30 9 20 25c46 18 66 52 46 108z" fill="#76ebbb" stroke="#c8ffea" stroke-width="3" stroke-linejoin="round"/>
+<text x="45" y="64" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#76ebbb">DETERMINISTIC EVALUATION TOOLKIT</text>
+<text x="42" y="138" font-family="system-ui,sans-serif" font-size="72" font-weight="800" fill="#fff">Chess<tspan fill="#76ebbb">Lab</tspan></text>
+<text x="48" y="181" font-family="system-ui,sans-serif" font-size="24" fill="#e1edf2">Generate. Verify. Compare. Every square counts.</text>
+<g font-family="monospace" font-size="19" fill="#e1edf2"><rect x="48" y="219" width="130" height="54" rx="9" fill="#193f49" stroke="#76ebbb"/><text x="81" y="254">FEN</text><path d="M185 246h36m-8-8 8 8-8 8" stroke="#76ebbb" fill="none" stroke-width="3"/><rect x="230" y="219" width="130" height="54" rx="9" fill="#193f49" stroke="#76ebbb"/><text x="263" y="254">UCI</text><path d="M367 246h36m-8-8 8 8-8 8" stroke="#76ebbb" fill="none" stroke-width="3"/><rect x="412" y="219" width="218" height="54" rx="9" fill="#76ebbb"/><text x="435" y="254" fill="#15303b" font-weight="bold">EXACT SCORE</text></g>
+</svg>
