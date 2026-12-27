@@ -1,0 +1,291 @@
+{
+  "schema": "chesslab-run-v1",
+  "model": "first-legal",
+  "mode": "oracle",
+  "dataset_sha256": "e6decfdeebc28e090b9781b13f63487f73043dfe819f8372cb61d1b42a284a84",
+  "python_chess_version": "1.11.2",
+  "passed": 0,
+  "total": 33,
+  "accuracy": 0.0,
+  "attempted": 33,
+  "missing": 0,
+  "by_category": {
+    "mate_multiple": {
+      "passed": 0,
+      "total": 4
+    },
+    "mate_single": {
+      "passed": 0,
+      "total": 8
+    },
+    "special_capture_promotion": {
+      "passed": 0,
+      "total": 1
+    },
+    "special_castling": {
+      "passed": 0,
+      "total": 1
+    },
+    "special_double_push": {
+      "passed": 0,
+      "total": 1
+    },
+    "special_en_passant": {
+      "passed": 0,
+      "total": 1
+    },
+    "special_underpromotion": {
+      "passed": 0,
+      "total": 1
+    },
+    "state_16_ply": {
+      "passed": 0,
+      "total": 4
+    },
+    "state_24_ply": {
+      "passed": 0,
+      "total": 4
+    },
+    "state_40_ply": {
+      "passed": 0,
+      "total": 4
+    },
+    "state_8_ply": {
+      "passed": 0,
+      "total": 4
+    }
+  },
+  "results": [
+    {
+      "id": "state-47edb2b360a0e078",
+      "task": "state",
+      "category": "special_castling",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-2eabfc0f8529e59a",
+      "task": "state",
+      "category": "special_en_passant",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-d551a851bc65ca8a",
+      "task": "state",
+      "category": "special_underpromotion",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-ad50f1e85276bb0b",
+      "task": "state",
+      "category": "special_capture_promotion",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-e76390a90a3f2c44",
+      "task": "state",
+      "category": "special_double_push",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-cb6a3228f2202383",
+      "task": "state",
+      "category": "state_8_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-06b71aa141b287d0",
+      "task": "state",
+      "category": "state_16_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-adb2b3bab1c2297a",
+      "task": "state",
+      "category": "state_24_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-64c09d62fa32f5e6",
+      "task": "state",
+      "category": "state_40_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-d25d0edc652af6cd",
+      "task": "state",
+      "category": "state_8_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-be0a8e59ba85f93a",
+      "task": "state",
+      "category": "state_16_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-504e420a5178870e",
+      "task": "state",
+      "category": "state_24_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-69f55e4363de5e30",
+      "task": "state",
+      "category": "state_40_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-4ad97e2d8d06f9bd",
+      "task": "state",
+      "category": "state_8_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-c231739ed3575e8e",
+      "task": "state",
+      "category": "state_16_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-0ec560b471019dec",
+      "task": "state",
+      "category": "state_24_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-d8b6480ebddea8c4",
+      "task": "state",
+      "category": "state_40_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-e47fb3f6f61695d6",
+      "task": "state",
+      "category": "state_8_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-b1f52372f629127e",
+      "task": "state",
+      "category": "state_16_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-9031f517b9b90222",
+      "task": "state",
+      "category": "state_24_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "state-9ee6f52502b95d4f",
+      "task": "state",
+      "category": "state_40_ply",
+      "correct": false,
+      "reason": "wrong_fen"
+    },
+    {
+      "id": "mate-e06154bd71258999",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-590227442a50cc78",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-cd0cee9bffffe875",
+      "task": "mate",
+      "category": "mate_multiple",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-eda9c7f48ecbaac8",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-31c8ae0055a77017",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-1e9c3b45038ffdb9",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-b3bcd7169d6cc18b",
+      "task": "mate",
+      "category": "mate_multiple",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-20f488eadad7c551",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-f06cf382a1874bd9",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-93279529f0ce8b52",
+      "task": "mate",
+      "category": "mate_single",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-3d1e281c3fec9a7c",
+      "task": "mate",
+      "category": "mate_multiple",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    },
+    {
+      "id": "mate-78c2448cf7551417",
+      "task": "mate",
+      "category": "mate_multiple",
+      "correct": false,
+      "reason": "not_a_valid_mating_uci"
+    }
+  ]
+}
